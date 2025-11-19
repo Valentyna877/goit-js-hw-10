@@ -98,4 +98,5 @@ button[type="submit"]:hover {
 
 .form input[type="radio"] {
     accent-color:#ff9000;
+    cursor: pointer;
 } 
